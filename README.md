@@ -104,4 +104,4 @@ I designed the agent and the rubric, made every call, and reviewed every judgeme
 
 **Aarti Panchal**, Bengaluru. Voice AI builder working on voice agents, telephony and agent testing for Indian languages.
 
-[LinkedIn](https://linkedin.com/in/aartipanchal01) · [Portfolio](https://aarti-panchal.site) · [GitHub](https://github.com/Aarti-panchal01)
+[LinkedIn](https://linkedin.com/in/aartipanchal01) · [Portfolio](https://aarrtiiflux.me) · [GitHub](https://github.com/Aarti-panchal01)
