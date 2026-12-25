@@ -18,6 +18,8 @@ A phone agent, "Priya", that takes home-delivery orders for a Bengaluru pizza ca
 
 ## 3. Results
 
+![Before and after for each check: most improved, two got worse and one never moved](docs/before-after.png)
+
 | | v1 (before) | v2 (after) |
 |---|---|---|
 | Calls | 3 | 4 |
@@ -67,6 +69,23 @@ Full prompt diff: [prompts/v1-to-v2.diff](prompts/v1-to-v2.diff). Both prompts: 
 ## 7. Extraction note (observed, not yet confirmed)
 
 The v1 agent returned 7 extraction fields per call (3/3). The v2 copy with multilingual mode on returned empty `extracted_data` on 4/4 calls, still empty on re-fetch. Both agents have the same 9 dispositions, and no other config change should affect post-call extraction. The copy was also created through the API, so that isn't ruled out. Repro: the same agent, one call with multilingual off and one with it on.
+
+## The story
+
+**Why I built it.** I was applying to work on voice agents and wanted to show how I find and fix problems, not only say I can. I made the calls myself in September 2026.
+
+**What I learned**
+
+- Fix the scoring rules before the second round, or you'll bend them to look better
+- Changing one thing can break another: the agent stopped misreading prices but began to repeat questions
+- A handful of calls gives a direction, not a statistic
+
+**With more time**
+
+- Make at least 20 calls for each version, with callers who aren't me
+- Move the price calculation out of the prompt
+
+**Where it stands.** Finished.
 
 ## Files
 
